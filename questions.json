@@ -1,0 +1,112 @@
+[
+  {
+    "questionNo": 1,
+    "question": "What is the primary purpose of an expository article?",
+    "options": [
+      "To entertain readers with fictional stories",
+      "To present facts and information objectively",
+      "To persuade readers to accept an opinion",
+      "To narrate a personal experience"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Which of these is not a type of article?",
+    "options": [
+      "Narrative",
+      "Argumentative",
+      "Haiku",
+      "Descriptive"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "What should the introduction of an article include?",
+    "options": [
+      "Only the author’s name",
+      "A hook, context, and thesis statement",
+      "A list of references",
+      "Detailed statistics"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "Which sentence is the best hook for an article about climate change?",
+    "options": [
+      "The weather is nice today.",
+      "Some people like ice cream.",
+      "I woke up at 7 AM.",
+      "Did you know 2023 was the hottest year on record?"
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": 5,
+    "question": "What is the ideal structure of an article?",
+    "options": [
+      "Title → Body → Conclusion → Introduction",
+      "Introduction → Body → Conclusion",
+      "Conclusion → Body → Title",
+      "Random paragraphs"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "Which article type uses emotional appeals to convince readers?",
+    "options": [
+      "Expository",
+      "Narrative",
+      "Persuasive",
+      "Descriptive"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "What is the role of subheadings in an article?",
+    "options": [
+      "To fill space",
+      "To break text and improve readability",
+      "To replace the conclusion",
+      "To list references"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Which adjective best fits a descriptive article about a forest?",
+    "options": [
+      "Boring",
+      "Green",
+      "Small",
+      "Enchanted"
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": 9,
+    "question": "What should the conclusion of an article do?",
+    "options": [
+      "Introduce new arguments",
+      "Summarise key points and/or call to action",
+      "Repeat the introduction word-for-word",
+      "List unrelated facts"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "Which is a key feature of a narrative article?",
+    "options": [
+      "Chronological storytelling",
+      "Statistical data",
+      "Unverified opinions",
+      "Evidence-based body paragraph"
+    ],
+    "correct": 0
+  }
+]
